@@ -1,0 +1,16 @@
+@import "tailwindcss";
+:root{color-scheme:dark}
+body{background:radial-gradient(circle at 70% 20%,#3a2a78,#14102b 60%) fixed #14102b;color:#f3f0ff;font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
+h1,h2,h3{font-family:'Chakra Petch',system-ui,sans-serif}
+h2{font-size:2rem;margin-bottom:.75rem}
+.panel{background:#14102bd9;border:1px solid #6ee7f955;border-left:5px solid #ffc857;padding:1.5rem;width:100%;max-width:34rem}
+.btn{border:1px solid #6ee7f9;background:#14102be6;padding:.5rem .9rem;cursor:pointer}
+.btn[aria-pressed=true]{background:#ffc857;color:#14102b;box-shadow:0 0 20px #ffc857}
+.node{border-radius:99px;box-shadow:0 0 12px #6ee7f988}
+.card{display:block;width:100%;text-align:left;transition:transform .15s}
+dialog{margin:auto;color:inherit;max-height:85svh}
+dialog::backdrop{background:#0a0718cc;backdrop-filter:blur(4px)}
+:focus-visible{outline:3px solid #ff6b8b;outline-offset:3px}
+.bar{height:8px;background:#ffc857;animation:load 1.4s ease forwards}
+@keyframes load{from{width:0}to{width:100%}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none}.card{transition:none}}
