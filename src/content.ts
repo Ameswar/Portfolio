@@ -25,6 +25,6 @@ export const content = {
   learned: ['あ', 'い', 'う', 'ア', 'カ', 'サ'],
   learning: ['字', '学', '本'], // sample kanji: edit to match what you study
   languages: ['English', 'Hindi', 'Malayalam', 'Tamil', 'Japanese (learning)'],
-  hobbies: ['[PLACEHOLDER: hobby 1]', '[PLACEHOLDER: hobby 2]', '[PLACEHOLDER: hobby 3]'],
+  hobbies: ['Play Games', 'Local LLMs','Music'],
   email: 'Ameswarri@gmail.com',
 }
